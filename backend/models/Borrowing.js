@@ -1,0 +1,35 @@
+const mongoose = require("mongoose");
+
+const borrowingSchema = new mongoose.Schema(
+  {
+    memberId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Member",
+      required: [true, "memberId reference is required"],
+    },
+    bookId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Book",
+      required: [true, "bookId reference is required"],
+    },
+    borrowDate: {
+      type: Date,
+      required: [true, "borrowDate is required"],
+    },
+    returnDate: {
+      type: Date,
+      required: [true, "returnDate is required"],
+    },
+    status: {
+      type: String,
+      enum: {
+        values: ["borrowed", "returned", "overdue"],
+        message: "status must be one of: borrowed, returned, overdue",
+      },
+      default: "borrowed",
+    },
+  },
+  { timestamps: true }
+);
+
+module.exports = mongoose.model("Borrowing", borrowingSchema);
