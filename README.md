@@ -2,12 +2,12 @@
 
 A basic Library Book Management System built with **React** (frontend), **Express.js** (backend REST API), and **MongoDB / Mongoose** (schema design).
 
-> Replace `[RollNo]` and `[Batch]` below with your actual roll number and batch before submission, and rename this repo to `itue301-exam-[your-roll-number]-[batch]`.
+> Replace `[24DIT044]` and `[B]` below with your actual roll number and batch before submission, and rename this repo to `itue301-exam-[24DIT044]-[B]`.
 
 ## Project Structure
 
 ```
-itue301-exam-[roll-number]-[batch]/
+itue301-exam-[24DIT044]-[B]/
 ├── frontend/          React app (Vite)
 ├── backend/           Express API + Mongoose models
 ├── .env.example
